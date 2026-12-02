@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796208021455,
+  "lastUpdate": 1796208023303,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -36297,6 +36297,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/b9148d4a0fd3e2af04adbca233aa631b56506f93"
         },
         "date": 1795466171041,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "46edb6cba681479914d902f854b77c85613e7e29",
+          "message": "Merge commit from fork\n\nRaise on a malformed string in the C lexer",
+          "timestamp": "2026-12-02T05:37:38-05:00",
+          "tree_id": "5a3fb73e994ad2e764e9078b68b7daeee709d1c6",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/46edb6cba681479914d902f854b77c85613e7e29"
+        },
+        "date": 1796208022948,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
