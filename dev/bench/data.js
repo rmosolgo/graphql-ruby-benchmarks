@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796208110922,
+  "lastUpdate": 1796210372915,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -7520,6 +7520,86 @@ window.BENCHMARK_DATA = {
             "range": "±0.0%",
             "unit": "i/s",
             "extra": "136.000 iterations in 5.038653s (37.05 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "71b78a8ebf544ea6c0e5453519c731a1c19728f8",
+          "message": "Merge pull request #5914 from rmosolgo/claude/ci-failures-diagnosis-1f0102\n\nFix CI: Sorbet boolean returns and Chrome 158 system tests",
+          "timestamp": "2026-12-02T06:18:11-05:00",
+          "tree_id": "55f8562ac989a916b2ec779e708c9eed34376c84",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/71b78a8ebf544ea6c0e5453519c731a1c19728f8"
+        },
+        "date": 1796210372688,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4795,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "24.200k iterations in 5.046915s (208.55 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 782.737,
+            "range": "±0.8%",
+            "unit": "i/s",
+            "extra": "3.952k iterations in 5.048952s (1.28 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1937,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "9.750k iterations in 5.033780s (516.29 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 159.43,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "810.000 iterations in 5.080607s (6.27 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 36.965,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "186.000 iterations in 5.031820s (27.05 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 111.359,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "560.000 iterations in 5.028771s (8.98 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 3974,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "20.094k iterations in 5.055792s (251.61 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 33.266,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "168.000 iterations in 5.050244s (30.06 ms/i)"
           }
         ]
       }
