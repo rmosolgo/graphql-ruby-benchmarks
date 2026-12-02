@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796210374635,
+  "lastUpdate": 1796210376308,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -35179,6 +35179,60 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/97a31032f666d754fb1b7fb771fa7dc7e7672c91"
         },
         "date": 1796208109162,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "71b78a8ebf544ea6c0e5453519c731a1c19728f8",
+          "message": "Merge pull request #5914 from rmosolgo/claude/ci-failures-diagnosis-1f0102\n\nFix CI: Sorbet boolean returns and Chrome 158 system tests",
+          "timestamp": "2026-12-02T06:18:11-05:00",
+          "tree_id": "55f8562ac989a916b2ec779e708c9eed34376c84",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/71b78a8ebf544ea6c0e5453519c731a1c19728f8"
+        },
+        "date": 1796210376110,
         "tool": "rubymemory",
         "benches": [
           {
