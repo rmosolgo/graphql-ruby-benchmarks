@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796755539155,
+  "lastUpdate": 1796755629172,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -8240,6 +8240,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.1%",
             "unit": "i/s",
             "extra": "240.000 iterations in 5.005511s (20.86 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "54cd0cd0c79fe73fed1c734b65d1fd2bdd21e7bf",
+          "message": "Merge pull request #5889 from ydah/fix-c-lexer-block-string-columns\n\nFix C lexer columns after multiline block strings",
+          "timestamp": "2026-12-08T13:45:37-05:00",
+          "tree_id": "469ad904493e61e2ef0e252fe869a8473856f5eb",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/54cd0cd0c79fe73fed1c734b65d1fd2bdd21e7bf"
+        },
+        "date": 1796755628973,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4022,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "20.196k iterations in 5.021514s (248.64 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 649.076,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "3.264k iterations in 5.028685s (1.54 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1591,
+            "range": "±2.3%",
+            "unit": "i/s",
+            "extra": "8.000k iterations in 5.027934s (628.49 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 136.121,
+            "range": "±3.7%",
+            "unit": "i/s",
+            "extra": "686.000 iterations in 5.039640s (7.35 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 31.17,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "156.000 iterations in 5.004742s (32.08 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 96.889,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "486.000 iterations in 5.016045s (10.32 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 3229,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "16.317k iterations in 5.052706s (309.66 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 28.06,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "142.000 iterations in 5.060528s (35.64 ms/i)"
           }
         ]
       }
