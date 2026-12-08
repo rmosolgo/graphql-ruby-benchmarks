@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796753516918,
+  "lastUpdate": 1796753518764,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -38065,6 +38065,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/55bf8a9c35326e6518b561f1a2b7d448510d7383"
         },
         "date": 1796753334269,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a1a2865cbd1caff37b1a48fd0058d96bad16b740",
+          "message": "Merge pull request #5911 from fuzzyrichie/async-dataloader-rails-state\n\nDocument Rails request state, the query cache and GraphQL::Batch with AsyncDataloader",
+          "timestamp": "2026-12-08T13:08:46-05:00",
+          "tree_id": "63c25b6694bccceebcffd74c5613977674440495",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a1a2865cbd1caff37b1a48fd0058d96bad16b740"
+        },
+        "date": 1796753518567,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
