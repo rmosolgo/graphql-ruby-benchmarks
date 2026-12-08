@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796754214902,
+  "lastUpdate": 1796754217245,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -39391,6 +39391,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/13c9dacbf430f0fd1719ab6bfe350f52feb3a4ac"
         },
         "date": 1796753821904,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5c2b5ea265561701b46124f8826f7ebb355ae842",
+          "message": "Merge pull request #5906 from ydah/inherit-multiplex-execution-engine\n\nHonor inherited execution engine settings in multiplex",
+          "timestamp": "2026-12-08T13:22:02-05:00",
+          "tree_id": "830647a0caa8562ce8fa4f62e69823695b39bf70",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/5c2b5ea265561701b46124f8826f7ebb355ae842"
+        },
+        "date": 1796754216502,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
