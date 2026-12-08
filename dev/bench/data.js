@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796753518764,
+  "lastUpdate": 1796753602958,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -7760,6 +7760,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.4%",
             "unit": "i/s",
             "extra": "146.000 iterations in 5.011976s (34.33 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "62a2efbdbddc39e51875c6255778884a394d3e78",
+          "message": "Merge pull request #5923 from PRIMITIFA/fix/unwrap-alias-itself\n\nDefine unwrap instead of aliasing Kernel#itself",
+          "timestamp": "2026-12-08T13:09:59-05:00",
+          "tree_id": "f9f7c61d2cfb7cf62f0183c9b936908ee8a54dae",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/62a2efbdbddc39e51875c6255778884a394d3e78"
+        },
+        "date": 1796753602697,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5248,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "26.750k iterations in 5.096939s (190.54 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 863.089,
+            "range": "±1.0%",
+            "unit": "i/s",
+            "extra": "4.386k iterations in 5.081748s (1.16 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2231,
+            "range": "±3.8%",
+            "unit": "i/s",
+            "extra": "11.289k iterations in 5.060540s (448.27 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 182.376,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "918.000 iterations in 5.033569s (5.48 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 36.967,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "186.000 iterations in 5.031518s (27.05 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 117.553,
+            "range": "±4.3%",
+            "unit": "i/s",
+            "extra": "594.000 iterations in 5.053059s (8.51 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4738,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "24.009k iterations in 5.067778s (211.08 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 34.613,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "174.000 iterations in 5.027013s (28.89 ms/i)"
           }
         ]
       }
