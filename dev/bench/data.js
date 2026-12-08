@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796754748217,
+  "lastUpdate": 1796754751384,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -37567,6 +37567,60 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/5c2b5ea265561701b46124f8826f7ebb355ae842"
         },
         "date": 1796754214441,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1c18946a63f60920eb94035a994001c16c46c50b",
+          "message": "Merge pull request #5888 from ydah/fix-c-lexer-crlf-lines\n\nCount CRLF as one newline in the C lexer",
+          "timestamp": "2026-12-08T13:31:07-05:00",
+          "tree_id": "08a9e0a7104dd959534d53469fe8d39f58e2fd56",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1c18946a63f60920eb94035a994001c16c46c50b"
+        },
+        "date": 1796754751022,
         "tool": "rubymemory",
         "benches": [
           {
