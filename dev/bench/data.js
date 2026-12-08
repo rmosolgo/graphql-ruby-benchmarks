@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796753607554,
+  "lastUpdate": 1796753609249,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -38507,6 +38507,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/a1a2865cbd1caff37b1a48fd0058d96bad16b740"
         },
         "date": 1796753518567,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "62a2efbdbddc39e51875c6255778884a394d3e78",
+          "message": "Merge pull request #5923 from PRIMITIFA/fix/unwrap-alias-itself\n\nDefine unwrap instead of aliasing Kernel#itself",
+          "timestamp": "2026-12-08T13:09:59-05:00",
+          "tree_id": "f9f7c61d2cfb7cf62f0183c9b936908ee8a54dae",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/62a2efbdbddc39e51875c6255778884a394d3e78"
+        },
+        "date": 1796753609031,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
