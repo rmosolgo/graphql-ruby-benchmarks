@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796753820444,
+  "lastUpdate": 1796753822252,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -38949,6 +38949,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/62a2efbdbddc39e51875c6255778884a394d3e78"
         },
         "date": 1796753609031,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "13c9dacbf430f0fd1719ab6bfe350f52feb3a4ac",
+          "message": "Merge pull request #5924 from Asimmirzac/next-abstract-field-parent-runtime-type\n\nExecution::Next: don't overwrite the parent's runtime type with an abstract field's type",
+          "timestamp": "2026-12-08T13:15:30-05:00",
+          "tree_id": "538003d24e37b17ee57d4aaa58ef486eb8b6c256",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/13c9dacbf430f0fd1719ab6bfe350f52feb3a4ac"
+        },
+        "date": 1796753821904,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
