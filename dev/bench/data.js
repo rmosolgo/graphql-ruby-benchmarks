@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796753822252,
+  "lastUpdate": 1796754210457,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -7920,6 +7920,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.8%",
             "unit": "i/s",
             "extra": "177.000 iterations in 5.034046s (28.44 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5c2b5ea265561701b46124f8826f7ebb355ae842",
+          "message": "Merge pull request #5906 from ydah/inherit-multiplex-execution-engine\n\nHonor inherited execution engine settings in multiplex",
+          "timestamp": "2026-12-08T13:22:02-05:00",
+          "tree_id": "830647a0caa8562ce8fa4f62e69823695b39bf70",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/5c2b5ea265561701b46124f8826f7ebb355ae842"
+        },
+        "date": 1796754209880,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4027,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "20.500k iterations in 5.090473s (248.32 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 669.804,
+            "range": "±1.3%",
+            "unit": "i/s",
+            "extra": "3.350k iterations in 5.001466s (1.49 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1525,
+            "range": "±5.5%",
+            "unit": "i/s",
+            "extra": "7.742k iterations in 5.075751s (655.61 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 139.994,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "700.000 iterations in 5.000203s (7.14 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 31.113,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "156.000 iterations in 5.013999s (32.14 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 99.464,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "504.000 iterations in 5.067153s (10.05 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 3326,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "16.807k iterations in 5.053054s (300.65 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 27.309,
+            "range": "±3.7%",
+            "unit": "i/s",
+            "extra": "138.000 iterations in 5.053199s (36.62 ms/i)"
           }
         ]
       }
