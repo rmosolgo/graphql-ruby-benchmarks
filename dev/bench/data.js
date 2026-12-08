@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796755537347,
+  "lastUpdate": 1796755539155,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -40717,6 +40717,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/c962b370a0a1e872d96c477600c1107179e31e13"
         },
         "date": 1796755202469,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a1823279d9de4e7762671c44babb5ed1b32490fa",
+          "message": "Merge pull request #5905 from ydah/document-extra-types-visibility\n\nDocument the extra_types exception to type visibility",
+          "timestamp": "2026-12-08T13:44:00-05:00",
+          "tree_id": "616805ccb4a4cbb9ec5fd8e45689ccc8eec9e866",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a1823279d9de4e7762671c44babb5ed1b32490fa"
+        },
+        "date": 1796755538799,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
