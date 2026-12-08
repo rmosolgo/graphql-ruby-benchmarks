@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796210377956,
+  "lastUpdate": 1796753326940,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -7600,6 +7600,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.0%",
             "unit": "i/s",
             "extra": "168.000 iterations in 5.050244s (30.06 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "55bf8a9c35326e6518b561f1a2b7d448510d7383",
+          "message": "Merge pull request #5912 from rmosolgo/dependabot/npm_and_yarn/javascript_client/glob-14.0.6\n\nBump glob from 14.0.2 to 14.0.6 in /javascript_client",
+          "timestamp": "2026-12-08T13:05:48-05:00",
+          "tree_id": "66ec3692dc1fe72cde24dd3ffe6a653b44066a13",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/55bf8a9c35326e6518b561f1a2b7d448510d7383"
+        },
+        "date": 1796753326475,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6374,
+            "range": "±0.7%",
+            "unit": "i/s",
+            "extra": "32.487k iterations in 5.097001s (156.89 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1038,
+            "range": "±0.7%",
+            "unit": "i/s",
+            "extra": "5.200k iterations in 5.007980s (963.07 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2662,
+            "range": "±5.9%",
+            "unit": "i/s",
+            "extra": "13.416k iterations in 5.040115s (375.68 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 213.922,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "1.080k iterations in 5.048561s (4.67 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 50.097,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "255.000 iterations in 5.090124s (19.96 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 150.788,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "756.000 iterations in 5.013651s (6.63 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 5425,
+            "range": "±8.2%",
+            "unit": "i/s",
+            "extra": "27.486k iterations in 5.066122s (184.32 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 47.777,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "240.000 iterations in 5.023384s (20.93 ms/i)"
           }
         ]
       }
