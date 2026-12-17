@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797538299602,
+  "lastUpdate": 1797538301503,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -44695,6 +44695,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/a34f818f05d3b2c517cbdeadbea908308ea5e0a5"
         },
         "date": 1797538129159,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1b966778d5abd561c3bab81d60d386edb27e108f",
+          "message": "Merge pull request #5939 from ydah/perf/lazy-query-logger\n\nDefer query logger creation until first use",
+          "timestamp": "2026-12-17T15:10:10-05:00",
+          "tree_id": "a05561333faef41d06fc94a6c84eb51aca51394c",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1b966778d5abd561c3bab81d60d386edb27e108f"
+        },
+        "date": 1797538301114,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
