@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797525914164,
+  "lastUpdate": 1797526007144,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -8640,6 +8640,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.1%",
             "unit": "i/s",
             "extra": "236.000 iterations in 5.064367s (21.46 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e069d400879aa7d42099e2e4eff4ada3cabf3b5b",
+          "message": "Merge pull request #5935 from apoorvdarshan/fix/5928-errors-without-path\n\nExecution::Next: don't crash on context errors without a path",
+          "timestamp": "2026-12-17T11:45:16-05:00",
+          "tree_id": "2544637e9967197106c915f714f6ef3a8e207221",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e069d400879aa7d42099e2e4eff4ada3cabf3b5b"
+        },
+        "date": 1797526006751,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4150,
+            "range": "±1.4%",
+            "unit": "i/s",
+            "extra": "20.988k iterations in 5.057368s (240.96 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 685.105,
+            "range": "±1.0%",
+            "unit": "i/s",
+            "extra": "3.432k iterations in 5.009453s (1.46 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1584,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "8.037k iterations in 5.074955s (631.45 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 142.59,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "714.000 iterations in 5.007378s (7.01 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 32.543,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "165.000 iterations in 5.070153s (30.73 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 101.238,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "513.000 iterations in 5.067280s (9.88 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 3217,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "16.400k iterations in 5.098128s (310.86 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 29.047,
+            "range": "±3.4%",
+            "unit": "i/s",
+            "extra": "146.000 iterations in 5.026321s (34.43 ms/i)"
           }
         ]
       }
