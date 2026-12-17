@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797526011603,
+  "lastUpdate": 1797526013731,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -43389,6 +43389,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e069d400879aa7d42099e2e4eff4ada3cabf3b5b",
+          "message": "Merge pull request #5935 from apoorvdarshan/fix/5928-errors-without-path\n\nExecution::Next: don't crash on context errors without a path",
+          "timestamp": "2026-12-17T11:45:16-05:00",
+          "tree_id": "2544637e9967197106c915f714f6ef3a8e207221",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e069d400879aa7d42099e2e4eff4ada3cabf3b5b"
+        },
+        "date": 1797526013346,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.96,
             "unit": "%"
           }
         ]
