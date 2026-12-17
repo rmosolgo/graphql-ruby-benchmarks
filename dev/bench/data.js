@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797524901774,
+  "lastUpdate": 1797524903899,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -42043,6 +42043,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/dccfd48d774c508894941b2e3c7ccb515bbe002e"
         },
         "date": 1796758400845,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f75e0d1bf19239da53d162f54f845e780ccca4d2",
+          "message": "Merge pull request #5934 from fuzzyrichie/next-lazy-sibling-error-finalizers\n\nExecution::Next: report errors after a lazy non-null sibling",
+          "timestamp": "2026-12-17T11:26:02-05:00",
+          "tree_id": "fd57bed0a6a280cb753575ea99917785249a7eda",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/f75e0d1bf19239da53d162f54f845e780ccca4d2"
+        },
+        "date": 1797524903362,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
