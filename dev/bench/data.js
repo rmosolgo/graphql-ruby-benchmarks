@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797525816144,
+  "lastUpdate": 1797525821385,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -42485,6 +42485,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/f75e0d1bf19239da53d162f54f845e780ccca4d2"
         },
         "date": 1797524903362,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.97,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f3c98ae9eaea6239a65b6e8e1f54696b8e5dd009",
+          "message": "Merge pull request #5931 from rmosolgo/dependabot/github_actions/ruby/setup-ruby-1.348.0\n\nBump ruby/setup-ruby from 1.345.0 to 1.348.0",
+          "timestamp": "2026-12-17T11:42:05-05:00",
+          "tree_id": "f1681e11d114b0849abb36e9cd809ee6963e87cf",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/f3c98ae9eaea6239a65b6e8e1f54696b8e5dd009"
+        },
+        "date": 1797525821190,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
