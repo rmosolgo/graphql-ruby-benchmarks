@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797538127792,
+  "lastUpdate": 1797538129515,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -44253,6 +44253,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/e67dbdd33602c4a2a46f0322702858adcad2b6bb"
         },
         "date": 1797526251176,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a34f818f05d3b2c517cbdeadbea908308ea5e0a5",
+          "message": "Merge pull request #5941 from ydah/fix/ci-test-stability\n\nStabilize Action Cable and timing-sensitive CI tests",
+          "timestamp": "2026-12-17T15:07:01-05:00",
+          "tree_id": "e7994c55919c5d1ae273e3197dde589945cd1fc2",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a34f818f05d3b2c517cbdeadbea908308ea5e0a5"
+        },
+        "date": 1797538129159,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
