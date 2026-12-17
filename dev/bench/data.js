@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797526251546,
+  "lastUpdate": 1797538123325,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -8800,6 +8800,86 @@ window.BENCHMARK_DATA = {
             "range": "±8.5%",
             "unit": "i/s",
             "extra": "240.000 iterations in 5.080701s (21.17 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a34f818f05d3b2c517cbdeadbea908308ea5e0a5",
+          "message": "Merge pull request #5941 from ydah/fix/ci-test-stability\n\nStabilize Action Cable and timing-sensitive CI tests",
+          "timestamp": "2026-12-17T15:07:01-05:00",
+          "tree_id": "e7994c55919c5d1ae273e3197dde589945cd1fc2",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a34f818f05d3b2c517cbdeadbea908308ea5e0a5"
+        },
+        "date": 1797538122926,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6644,
+            "range": "±1.2%",
+            "unit": "i/s",
+            "extra": "33.558k iterations in 5.051187s (150.52 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1085,
+            "range": "±1.2%",
+            "unit": "i/s",
+            "extra": "5.512k iterations in 5.079149s (921.47 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2640,
+            "range": "±4.8%",
+            "unit": "i/s",
+            "extra": "13.450k iterations in 5.095497s (378.85 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 218.431,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "1.100k iterations in 5.035912s (4.58 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 53.186,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "270.000 iterations in 5.076564s (18.80 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 153.969,
+            "range": "±1.3%",
+            "unit": "i/s",
+            "extra": "780.000 iterations in 5.065969s (6.49 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 5627,
+            "range": "±7.7%",
+            "unit": "i/s",
+            "extra": "28.134k iterations in 5.000017s (177.72 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 48.139,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "244.000 iterations in 5.068663s (20.77 ms/i)"
           }
         ]
       }
