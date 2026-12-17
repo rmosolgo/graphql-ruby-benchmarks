@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797538129515,
+  "lastUpdate": 1797538295375,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -8880,6 +8880,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.1%",
             "unit": "i/s",
             "extra": "244.000 iterations in 5.068663s (20.77 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1b966778d5abd561c3bab81d60d386edb27e108f",
+          "message": "Merge pull request #5939 from ydah/perf/lazy-query-logger\n\nDefer query logger creation until first use",
+          "timestamp": "2026-12-17T15:10:10-05:00",
+          "tree_id": "a05561333faef41d06fc94a6c84eb51aca51394c",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1b966778d5abd561c3bab81d60d386edb27e108f"
+        },
+        "date": 1797538295041,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6675,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "33.768k iterations in 5.059020s (149.82 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1061,
+            "range": "±6.2%",
+            "unit": "i/s",
+            "extra": "5.372k iterations in 5.062724s (942.43 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 3081,
+            "range": "±5.3%",
+            "unit": "i/s",
+            "extra": "15.650k iterations in 5.078874s (324.53 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 228.959,
+            "range": "±4.4%",
+            "unit": "i/s",
+            "extra": "1.166k iterations in 5.092623s (4.37 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 51.367,
+            "range": "±7.8%",
+            "unit": "i/s",
+            "extra": "260.000 iterations in 5.061628s (19.47 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 154.765,
+            "range": "±5.2%",
+            "unit": "i/s",
+            "extra": "780.000 iterations in 5.039908s (6.46 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 7320,
+            "range": "±4.8%",
+            "unit": "i/s",
+            "extra": "36.795k iterations in 5.026557s (136.61 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 49.838,
+            "range": "±4.0%",
+            "unit": "i/s",
+            "extra": "252.000 iterations in 5.056413s (20.07 ms/i)"
           }
         ]
       }
