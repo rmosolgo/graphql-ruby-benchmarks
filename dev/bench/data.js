@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797526249457,
+  "lastUpdate": 1797526251546,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -43811,6 +43811,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/e069d400879aa7d42099e2e4eff4ada3cabf3b5b"
         },
         "date": 1797526013346,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e67dbdd33602c4a2a46f0322702858adcad2b6bb",
+          "message": "Merge pull request #5938 from ydah/perf/next-pending-steps\n\nAvoid quadratic pending step removal in Execution::Next",
+          "timestamp": "2026-12-17T11:49:22-05:00",
+          "tree_id": "7cf62616a5ef7295efbfae26276326f8d4c778c4",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e67dbdd33602c4a2a46f0322702858adcad2b6bb"
+        },
+        "date": 1797526251176,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
