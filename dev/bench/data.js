@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623445592,
+  "lastUpdate": 1797623541051,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9440,6 +9440,86 @@ window.BENCHMARK_DATA = {
             "range": "±6.5%",
             "unit": "i/s",
             "extra": "232.000 iterations in 5.000960s (21.56 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2be598afc24e1e3e98e67582fb8e90a3cb9645f8",
+          "message": "Merge pull request #5951 from singye3/next-resolver-trace-argument-order\n\nExecution::Next: pass objects before arguments in resolver trace hooks",
+          "timestamp": "2026-12-18T14:49:15-05:00",
+          "tree_id": "f089afd58d2345b9009dd2a58a2cd1cc59ec65ba",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/2be598afc24e1e3e98e67582fb8e90a3cb9645f8"
+        },
+        "date": 1797623540859,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6584,
+            "range": "±1.1%",
+            "unit": "i/s",
+            "extra": "33.507k iterations in 5.089247s (151.89 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1072,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "5.450k iterations in 5.082409s (932.55 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 3054,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "15.350k iterations in 5.025971s (327.42 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 221.272,
+            "range": "±1.4%",
+            "unit": "i/s",
+            "extra": "1.122k iterations in 5.070691s (4.52 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 51.499,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "260.000 iterations in 5.048617s (19.42 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 154.217,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "780.000 iterations in 5.057793s (6.48 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 7381,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "37.230k iterations in 5.044218s (135.49 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 47.809,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "240.000 iterations in 5.020004s (20.92 ms/i)"
           }
         ]
       }
