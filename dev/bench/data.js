@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797554574457,
+  "lastUpdate": 1797554576514,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -45579,6 +45579,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/ee08d60791c45b7e86ff74c59a2ebb7fcce65673"
         },
         "date": 1797539752689,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "803ac6d51ec8d85298b260a02eb29788d5268a76",
+          "message": "Merge pull request #5946 from ydah/perf/memoize-connection-cursor-encoder\n\nMemoize the cursor encoder per connection",
+          "timestamp": "2026-12-17T19:41:10-05:00",
+          "tree_id": "309d2f26abac4a1f04cc4b3d742459aa19775e66",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/803ac6d51ec8d85298b260a02eb29788d5268a76"
+        },
+        "date": 1797554576139,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
