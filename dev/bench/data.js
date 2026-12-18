@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797558163559,
+  "lastUpdate": 1797558165213,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -46483,6 +46483,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.95,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "80e76a899390ca19e3b5717894f12829a6e92cf3",
+          "message": "Merge pull request #5948 from ydah/perf/count-registered-lazy-classes\n\nAvoid scanning cached lookups in Schema.resolves_lazies?",
+          "timestamp": "2026-12-17T20:41:14-05:00",
+          "tree_id": "0586971a6b4564c2bc394eff62b57b9c1259bf46",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/80e76a899390ca19e3b5717894f12829a6e92cf3"
+        },
+        "date": 1797558165007,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.94,
             "unit": "%"
           }
         ]
