@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623544229,
+  "lastUpdate": 1797623545787,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -47789,6 +47789,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/e44b03a4e3968d3f7b4f9726ee545728daf3dc75"
         },
         "date": 1797623445242,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2be598afc24e1e3e98e67582fb8e90a3cb9645f8",
+          "message": "Merge pull request #5951 from singye3/next-resolver-trace-argument-order\n\nExecution::Next: pass objects before arguments in resolver trace hooks",
+          "timestamp": "2026-12-18T14:49:15-05:00",
+          "tree_id": "f089afd58d2345b9009dd2a58a2cd1cc59ec65ba",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/2be598afc24e1e3e98e67582fb8e90a3cb9645f8"
+        },
+        "date": 1797623545631,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
