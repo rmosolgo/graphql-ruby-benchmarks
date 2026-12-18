@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797558161945,
+  "lastUpdate": 1797558163559,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -43547,6 +43547,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - retained memsize",
             "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "80e76a899390ca19e3b5717894f12829a6e92cf3",
+          "message": "Merge pull request #5948 from ydah/perf/count-registered-lazy-classes\n\nAvoid scanning cached lookups in Schema.resolves_lazies?",
+          "timestamp": "2026-12-17T20:41:14-05:00",
+          "tree_id": "0586971a6b4564c2bc394eff62b57b9c1259bf46",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/80e76a899390ca19e3b5717894f12829a6e92cf3"
+        },
+        "date": 1797558163382,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8774000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4674000,
             "unit": "bytes"
           },
           {
