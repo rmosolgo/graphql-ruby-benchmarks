@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623443669,
+  "lastUpdate": 1797623445592,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -47367,6 +47367,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.93,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e44b03a4e3968d3f7b4f9726ee545728daf3dc75",
+          "message": "Merge pull request #5947 from ydah/perf/skip-default-relay-authorization\n\nSkip redundant authorization checks for Relay edges and connections",
+          "timestamp": "2026-12-18T14:48:40-05:00",
+          "tree_id": "97a869e51a21d233768cbb2857182b653ca28801",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e44b03a4e3968d3f7b4f9726ee545728daf3dc75"
+        },
+        "date": 1797623445242,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
             "unit": "%"
           }
         ]
