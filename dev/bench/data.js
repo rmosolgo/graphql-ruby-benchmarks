@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797557536191,
+  "lastUpdate": 1797558160020,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9200,6 +9200,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.9%",
             "unit": "i/s",
             "extra": "174.000 iterations in 5.069785s (29.14 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "80e76a899390ca19e3b5717894f12829a6e92cf3",
+          "message": "Merge pull request #5948 from ydah/perf/count-registered-lazy-classes\n\nAvoid scanning cached lookups in Schema.resolves_lazies?",
+          "timestamp": "2026-12-17T20:41:14-05:00",
+          "tree_id": "0586971a6b4564c2bc394eff62b57b9c1259bf46",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/80e76a899390ca19e3b5717894f12829a6e92cf3"
+        },
+        "date": 1797558159834,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4115,
+            "range": "±1.2%",
+            "unit": "i/s",
+            "extra": "20.750k iterations in 5.041985s (242.99 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 675.318,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "3.400k iterations in 5.034665s (1.48 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1888,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "9.537k iterations in 5.050095s (529.53 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 146.592,
+            "range": "±1.4%",
+            "unit": "i/s",
+            "extra": "742.000 iterations in 5.061669s (6.82 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 32.291,
+            "range": "±6.2%",
+            "unit": "i/s",
+            "extra": "162.000 iterations in 5.016909s (30.97 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 101.095,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "513.000 iterations in 5.074421s (9.89 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4371,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "22.032k iterations in 5.040492s (228.78 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 29.563,
+            "range": "±3.4%",
+            "unit": "i/s",
+            "extra": "148.000 iterations in 5.006233s (33.83 ms/i)"
           }
         ]
       }
