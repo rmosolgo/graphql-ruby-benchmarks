@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797539753343,
+  "lastUpdate": 1797554570406,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9040,6 +9040,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.7%",
             "unit": "i/s",
             "extra": "183.000 iterations in 5.003857s (27.34 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "803ac6d51ec8d85298b260a02eb29788d5268a76",
+          "message": "Merge pull request #5946 from ydah/perf/memoize-connection-cursor-encoder\n\nMemoize the cursor encoder per connection",
+          "timestamp": "2026-12-17T19:41:10-05:00",
+          "tree_id": "309d2f26abac4a1f04cc4b3d742459aa19775e66",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/803ac6d51ec8d85298b260a02eb29788d5268a76"
+        },
+        "date": 1797554569949,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6558,
+            "range": "±1.1%",
+            "unit": "i/s",
+            "extra": "33.051k iterations in 5.040153s (152.50 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1063,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "5.320k iterations in 5.005404s (940.87 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 3067,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "15.606k iterations in 5.088768s (326.08 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 218.277,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "1.100k iterations in 5.039459s (4.58 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 52.175,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "265.000 iterations in 5.079074s (19.17 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 152.642,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "765.000 iterations in 5.011737s (6.55 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 7105,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "36.000k iterations in 5.066909s (140.75 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 47.422,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "240.000 iterations in 5.060915s (21.09 ms/i)"
           }
         ]
       }
