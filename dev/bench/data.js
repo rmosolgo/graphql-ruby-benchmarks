@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623441756,
+  "lastUpdate": 1797623443669,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -44338,6 +44338,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - allocated memsize",
             "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e44b03a4e3968d3f7b4f9726ee545728daf3dc75",
+          "message": "Merge pull request #5947 from ydah/perf/skip-default-relay-authorization\n\nSkip redundant authorization checks for Relay edges and connections",
+          "timestamp": "2026-12-18T14:48:40-05:00",
+          "tree_id": "97a869e51a21d233768cbb2857182b653ca28801",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e44b03a4e3968d3f7b4f9726ee545728daf3dc75"
+        },
+        "date": 1797623443292,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8774000,
             "unit": "bytes"
           },
           {
