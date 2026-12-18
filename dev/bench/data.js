@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623350137,
+  "lastUpdate": 1797623352039,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -43945,6 +43945,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - retained memsize",
             "value": 4674000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "db1f00244acd69ff5d17980e2a214c43cd0706aa",
+          "message": "Merge pull request #5945 from rmosolgo/claude/graphql-input-validation-regression-91239e\n\nCall InputObject.validate_non_null_input overrides for variables",
+          "timestamp": "2026-12-18T14:46:50-05:00",
+          "tree_id": "95b3e65d37b008764de97bf0e148f580ef36c23f",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/db1f00244acd69ff5d17980e2a214c43cd0706aa"
+        },
+        "date": 1797623351753,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
             "unit": "bytes"
           },
           {
