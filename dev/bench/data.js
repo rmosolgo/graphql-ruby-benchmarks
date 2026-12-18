@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623354000,
+  "lastUpdate": 1797623439968,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9360,6 +9360,86 @@ window.BENCHMARK_DATA = {
             "range": "±0.0%",
             "unit": "i/s",
             "extra": "142.000 iterations in 5.044425s (35.52 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e44b03a4e3968d3f7b4f9726ee545728daf3dc75",
+          "message": "Merge pull request #5947 from ydah/perf/skip-default-relay-authorization\n\nSkip redundant authorization checks for Relay edges and connections",
+          "timestamp": "2026-12-18T14:48:40-05:00",
+          "tree_id": "97a869e51a21d233768cbb2857182b653ca28801",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e44b03a4e3968d3f7b4f9726ee545728daf3dc75"
+        },
+        "date": 1797623439590,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6798,
+            "range": "±4.6%",
+            "unit": "i/s",
+            "extra": "34.086k iterations in 5.014395s (147.11 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1129,
+            "range": "±6.7%",
+            "unit": "i/s",
+            "extra": "5.658k iterations in 5.010547s (885.57 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2884,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "14.586k iterations in 5.056836s (346.69 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 231.434,
+            "range": "±5.2%",
+            "unit": "i/s",
+            "extra": "1.176k iterations in 5.081352s (4.32 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 52.472,
+            "range": "±3.8%",
+            "unit": "i/s",
+            "extra": "265.000 iterations in 5.050346s (19.06 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 151.147,
+            "range": "±6.6%",
+            "unit": "i/s",
+            "extra": "756.000 iterations in 5.001738s (6.62 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6714,
+            "range": "±4.9%",
+            "unit": "i/s",
+            "extra": "34.000k iterations in 5.063860s (148.94 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 46.391,
+            "range": "±6.5%",
+            "unit": "i/s",
+            "extra": "232.000 iterations in 5.000960s (21.56 ms/i)"
           }
         ]
       }
