@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623352039,
+  "lastUpdate": 1797623354000,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -46925,6 +46925,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.94,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "db1f00244acd69ff5d17980e2a214c43cd0706aa",
+          "message": "Merge pull request #5945 from rmosolgo/claude/graphql-input-validation-regression-91239e\n\nCall InputObject.validate_non_null_input overrides for variables",
+          "timestamp": "2026-12-18T14:46:50-05:00",
+          "tree_id": "95b3e65d37b008764de97bf0e148f580ef36c23f",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/db1f00244acd69ff5d17980e2a214c43cd0706aa"
+        },
+        "date": 1797623353679,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.93,
             "unit": "%"
           }
         ]
