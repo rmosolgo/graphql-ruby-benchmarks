@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797557534449,
+  "lastUpdate": 1797557536191,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -46041,6 +46041,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c01203dbe45fe850863db18737d470085c653e33",
+          "message": "Merge pull request #5949 from ydah/perf/reuse-resolved-abstract-types\n\nReuse resolved interface and union types in Execution::Next",
+          "timestamp": "2026-12-17T20:30:49-05:00",
+          "tree_id": "7af0341e9b299430f1df9402cb12819361bfdb85",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/c01203dbe45fe850863db18737d470085c653e33"
+        },
+        "date": 1797557535857,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.54,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.95,
             "unit": "%"
           }
         ]
