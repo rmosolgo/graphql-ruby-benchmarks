@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797965336294,
+  "lastUpdate": 1797965428544,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10240,6 +10240,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.5%",
             "unit": "i/s",
             "extra": "142.000 iterations in 5.005334s (35.25 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "22669bfd060a941a45cb6e1d62367d251144400f",
+          "message": "Merge pull request #5971 from ydah/fix-fields-will-merge-exclusive-cache\n\nFind field conflicts in sub-selections already compared as mutually exclusive",
+          "timestamp": "2026-12-22T13:48:47-05:00",
+          "tree_id": "ffa33620db116fa4f331739c0d909f67ff3d3983",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/22669bfd060a941a45cb6e1d62367d251144400f"
+        },
+        "date": 1797965428098,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4082,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "20.562k iterations in 5.037681s (245.00 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 671.934,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "3.381k iterations in 5.031748s (1.49 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1821,
+            "range": "±2.3%",
+            "unit": "i/s",
+            "extra": "9.128k iterations in 5.011984s (549.08 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 145.657,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "742.000 iterations in 5.094169s (6.87 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 32.261,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "162.000 iterations in 5.021556s (31.00 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 91.301,
+            "range": "±6.6%",
+            "unit": "i/s",
+            "extra": "459.000 iterations in 5.027340s (10.95 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4189,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "21.114k iterations in 5.040455s (238.73 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 28.877,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "146.000 iterations in 5.055857s (34.63 ms/i)"
           }
         ]
       }
