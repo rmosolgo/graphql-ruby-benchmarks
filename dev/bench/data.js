@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962904097,
+  "lastUpdate": 1797963513783,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9840,6 +9840,86 @@ window.BENCHMARK_DATA = {
             "range": "±9.1%",
             "unit": "i/s",
             "extra": "225.000 iterations in 5.099746s (22.67 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a8bb00ce431b254520ee83d1ccbea01370ab09ce",
+          "message": "Merge pull request #5975 from ydah/round-trip-triple-quotes-in-descriptions\n\nRound-trip `\"\"\"` in descriptions through SDL",
+          "timestamp": "2026-12-22T13:17:11-05:00",
+          "tree_id": "64bea30b08b8660571cf2149c1272d45d81b3187",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a8bb00ce431b254520ee83d1ccbea01370ab09ce"
+        },
+        "date": 1797963513584,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 7092,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "35.770k iterations in 5.043643s (141.00 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1212,
+            "range": "±4.0%",
+            "unit": "i/s",
+            "extra": "6.080k iterations in 5.018404s (825.40 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 3119,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "15.657k iterations in 5.020325s (320.64 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 237.827,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "1.196k iterations in 5.028869s (4.20 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 58.268,
+            "range": "±1.7%",
+            "unit": "i/s",
+            "extra": "295.000 iterations in 5.062822s (17.16 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 169.75,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "864.000 iterations in 5.089846s (5.89 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 7340,
+            "range": "±4.2%",
+            "unit": "i/s",
+            "extra": "37.000k iterations in 5.040612s (136.23 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 53.315,
+            "range": "±3.8%",
+            "unit": "i/s",
+            "extra": "270.000 iterations in 5.064277s (18.76 ms/i)"
           }
         ]
       }
