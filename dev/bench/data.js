@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966758187,
+  "lastUpdate": 1797967151812,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10560,6 +10560,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.0%",
             "unit": "i/s",
             "extra": "171.000 iterations in 5.063134s (29.61 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d6a07f35e724d9a8fba68e30000dc9f08e7c0e38",
+          "message": "Merge pull request #5960 from 3johnmjimenez/fix/reject-empty-sdl-type-and-schema-extension\n\nReject empty SDL type and schema extensions in Ruby parser",
+          "timestamp": "2026-12-22T14:17:41-05:00",
+          "tree_id": "fff60b6401e4793db80db46742c8b9eef67ca70f",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/d6a07f35e724d9a8fba68e30000dc9f08e7c0e38"
+        },
+        "date": 1797967151241,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4167,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "20.976k iterations in 5.034112s (239.99 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 681.562,
+            "range": "±4.8%",
+            "unit": "i/s",
+            "extra": "3.408k iterations in 5.000280s (1.47 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1909,
+            "range": "±2.3%",
+            "unit": "i/s",
+            "extra": "9.617k iterations in 5.036815s (523.74 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 150.718,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "756.000 iterations in 5.016006s (6.63 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 34.153,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "171.000 iterations in 5.006922s (29.28 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 104.295,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "528.000 iterations in 5.062552s (9.59 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4342,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "22.048k iterations in 5.077903s (230.31 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 29.229,
+            "range": "±3.4%",
+            "unit": "i/s",
+            "extra": "148.000 iterations in 5.063463s (34.21 ms/i)"
           }
         ]
       }
