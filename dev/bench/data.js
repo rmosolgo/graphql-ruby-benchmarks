@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797963517209,
+  "lastUpdate": 1797963518830,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -50019,6 +50019,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.91,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a8bb00ce431b254520ee83d1ccbea01370ab09ce",
+          "message": "Merge pull request #5975 from ydah/round-trip-triple-quotes-in-descriptions\n\nRound-trip `\"\"\"` in descriptions through SDL",
+          "timestamp": "2026-12-22T13:17:11-05:00",
+          "tree_id": "64bea30b08b8660571cf2149c1272d45d81b3187",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/a8bb00ce431b254520ee83d1ccbea01370ab09ce"
+        },
+        "date": 1797963518642,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.9,
             "unit": "%"
           }
         ]
