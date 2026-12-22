@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797972522632,
+  "lastUpdate": 1797972524549,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -55303,6 +55303,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6"
         },
         "date": 1797971367283,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.92,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "distinct": true,
+          "id": "1a3373fb711baf21775f92959d3a1a4aec1cfa39",
+          "message": "2.6.17",
+          "timestamp": "2026-12-22T15:47:02-05:00",
+          "tree_id": "3927599fe12b7b7b94eebd633fce01e56f3c2778",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1a3373fb711baf21775f92959d3a1a4aec1cfa39"
+        },
+        "date": 1797972524233,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
