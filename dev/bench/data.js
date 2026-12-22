@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797971362709,
+  "lastUpdate": 1797971365414,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -51104,6 +51104,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - allocated memsize",
             "value": 8774000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6",
+          "message": "Merge pull request #5958 from 3johnmjimenez/fix/don-t-wrap-long-lines-in-graphql-language\n\nDon't wrap long lines in GraphQL::Language::BlockString.print",
+          "timestamp": "2026-12-22T15:27:08-05:00",
+          "tree_id": "9e30eb96f547ca6f041b86f4345b046b20fe2b97",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6"
+        },
+        "date": 1797971364857,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
             "unit": "bytes"
           },
           {
