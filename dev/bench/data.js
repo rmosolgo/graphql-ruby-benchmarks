@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797964964222,
+  "lastUpdate": 1797964966421,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -50883,6 +50883,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/ecb4be4a386ac90df0bef563a144bc6acff8da67"
         },
         "date": 1797963631286,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.9,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "82bde563f83781f149f072cff56be3aaa155efaa",
+          "message": "Merge pull request #5973 from ydah/raise-parse-error-for-out-of-range-unicode-escape\n\nRaise a parse error for out-of-range unicode escapes in the C parser",
+          "timestamp": "2026-12-22T13:41:07-05:00",
+          "tree_id": "91530a18394cdd070b72c31d03ae0fa3dc6d0bae",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/82bde563f83781f149f072cff56be3aaa155efaa"
+        },
+        "date": 1797964966016,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
