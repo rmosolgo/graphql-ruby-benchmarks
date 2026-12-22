@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797968093399,
+  "lastUpdate": 1797971360066,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10720,6 +10720,86 @@ window.BENCHMARK_DATA = {
             "range": "±4.4%",
             "unit": "i/s",
             "extra": "228.000 iterations in 5.041204s (22.11 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6",
+          "message": "Merge pull request #5958 from 3johnmjimenez/fix/don-t-wrap-long-lines-in-graphql-language\n\nDon't wrap long lines in GraphQL::Language::BlockString.print",
+          "timestamp": "2026-12-22T15:27:08-05:00",
+          "tree_id": "9e30eb96f547ca6f041b86f4345b046b20fe2b97",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6"
+        },
+        "date": 1797971359286,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4452,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "22.308k iterations in 5.010661s (224.61 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 734.708,
+            "range": "±1.0%",
+            "unit": "i/s",
+            "extra": "3.710k iterations in 5.049622s (1.36 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2063,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "10.488k iterations in 5.084093s (484.75 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 150.762,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "765.000 iterations in 5.074232s (6.63 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 35.299,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "177.000 iterations in 5.014264s (28.33 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 101.944,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "510.000 iterations in 5.002755s (9.81 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4734,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "23.919k iterations in 5.052235s (211.22 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 29.899,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "150.000 iterations in 5.016844s (33.45 ms/i)"
           }
         ]
       }
