@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797965236763,
+  "lastUpdate": 1797965329759,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10160,6 +10160,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.3%",
             "unit": "i/s",
             "extra": "153.000 iterations in 5.056351s (33.05 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6eca8d6bab30731e21343eae581a18235cb9b669",
+          "message": "Merge pull request #5970 from ydah/validate-one-of-in-variable-defaults\n\nReject null OneOf fields in variable default values",
+          "timestamp": "2026-12-22T13:46:08-05:00",
+          "tree_id": "162c99edada75cb60bf6710e21adc6977e5b1a46",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/6eca8d6bab30731e21343eae581a18235cb9b669"
+        },
+        "date": 1797965329244,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4040,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "20.328k iterations in 5.031721s (247.53 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 672.038,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "3.404k iterations in 5.065192s (1.49 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 1847,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "9.280k iterations in 5.023613s (541.34 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 136.223,
+            "range": "±5.1%",
+            "unit": "i/s",
+            "extra": "686.000 iterations in 5.035847s (7.34 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 30.434,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "154.000 iterations in 5.060133s (32.86 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 94.778,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "477.000 iterations in 5.032813s (10.55 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4018,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "20.200k iterations in 5.027850s (248.90 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 28.37,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "142.000 iterations in 5.005334s (35.25 ms/i)"
           }
         ]
       }
