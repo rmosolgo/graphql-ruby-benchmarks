@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797623545787,
+  "lastUpdate": 1797962476394,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9520,6 +9520,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.1%",
             "unit": "i/s",
             "extra": "240.000 iterations in 5.020004s (20.92 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0940bde6b9b4ac2271c1c342465ae337568ceeea",
+          "message": "Merge pull request #5979 from ydah/preserve-schema-descriptions-in-sdl\n\nPreserve schema descriptions through SDL",
+          "timestamp": "2026-12-22T12:59:20-05:00",
+          "tree_id": "6018dbdf89c0f31dde960feb6140593b24911a8c",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/0940bde6b9b4ac2271c1c342465ae337568ceeea"
+        },
+        "date": 1797962475937,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6917,
+            "range": "±5.2%",
+            "unit": "i/s",
+            "extra": "34.848k iterations in 5.037667s (144.56 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1123,
+            "range": "±7.3%",
+            "unit": "i/s",
+            "extra": "5.658k iterations in 5.037261s (890.29 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2960,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "14.850k iterations in 5.016740s (337.83 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 228.655,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "1.150k iterations in 5.029413s (4.37 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 54.823,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "276.000 iterations in 5.034413s (18.24 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 153.115,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "780.000 iterations in 5.094216s (6.53 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6734,
+            "range": "±4.5%",
+            "unit": "i/s",
+            "extra": "34.188k iterations in 5.076587s (148.49 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 48.636,
+            "range": "±6.2%",
+            "unit": "i/s",
+            "extra": "245.000 iterations in 5.037440s (20.56 ms/i)"
           }
         ]
       }
