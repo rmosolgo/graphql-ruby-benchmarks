@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966617413,
+  "lastUpdate": 1797966752033,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10480,6 +10480,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.9%",
             "unit": "i/s",
             "extra": "174.000 iterations in 5.058522s (29.07 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4e8410b63e7fc9ae361d8507af6bd37d2a8ab4b2",
+          "message": "Merge pull request #5962 from 3johnmjimenez/fix/fix-language-printer-when-object-interface\n\nFix Language::Printer when object interfaces or union types are nil",
+          "timestamp": "2026-12-22T14:10:59-05:00",
+          "tree_id": "30eaf6fee3b21350eb2f3aeb21c5439c4d43f4f5",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/4e8410b63e7fc9ae361d8507af6bd37d2a8ab4b2"
+        },
+        "date": 1797966751591,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5157,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "25.839k iterations in 5.010160s (193.90 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 830.827,
+            "range": "±1.7%",
+            "unit": "i/s",
+            "extra": "4.200k iterations in 5.055202s (1.20 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2585,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "13.144k iterations in 5.085095s (386.88 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 194.608,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "990.000 iterations in 5.087147s (5.14 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 38.829,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "195.000 iterations in 5.022021s (25.75 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 126.361,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "638.000 iterations in 5.049044s (7.91 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 5964,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "30.420k iterations in 5.100469s (167.67 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 33.774,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "171.000 iterations in 5.063134s (29.61 ms/i)"
           }
         ]
       }
