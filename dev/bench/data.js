@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797971367830,
+  "lastUpdate": 1797972518231,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10800,6 +10800,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.3%",
             "unit": "i/s",
             "extra": "150.000 iterations in 5.016844s (33.45 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "distinct": true,
+          "id": "1a3373fb711baf21775f92959d3a1a4aec1cfa39",
+          "message": "2.6.17",
+          "timestamp": "2026-12-22T15:47:02-05:00",
+          "tree_id": "3927599fe12b7b7b94eebd633fce01e56f3c2778",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1a3373fb711baf21775f92959d3a1a4aec1cfa39"
+        },
+        "date": 1797972517904,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5259,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "26.400k iterations in 5.020243s (190.16 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 852.691,
+            "range": "±1.4%",
+            "unit": "i/s",
+            "extra": "4.312k iterations in 5.056932s (1.17 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2477,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "12.495k iterations in 5.045339s (403.79 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 183.772,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "928.000 iterations in 5.049734s (5.44 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 36.896,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "186.000 iterations in 5.041161s (27.10 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 119.953,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "605.000 iterations in 5.043659s (8.34 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 5673,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "28.407k iterations in 5.007630s (176.28 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 33.64,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "171.000 iterations in 5.083270s (29.73 ms/i)"
           }
         ]
       }
