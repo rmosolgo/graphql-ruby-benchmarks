@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797972520592,
+  "lastUpdate": 1797972522632,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -51497,6 +51497,60 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6"
         },
         "date": 1797971364857,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "distinct": true,
+          "id": "1a3373fb711baf21775f92959d3a1a4aec1cfa39",
+          "message": "2.6.17",
+          "timestamp": "2026-12-22T15:47:02-05:00",
+          "tree_id": "3927599fe12b7b7b94eebd633fce01e56f3c2778",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/1a3373fb711baf21775f92959d3a1a4aec1cfa39"
+        },
+        "date": 1797972522256,
         "tool": "rubymemory",
         "benches": [
           {
