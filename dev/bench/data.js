@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962480276,
+  "lastUpdate": 1797962482493,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -48251,6 +48251,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.91,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0940bde6b9b4ac2271c1c342465ae337568ceeea",
+          "message": "Merge pull request #5979 from ydah/preserve-schema-descriptions-in-sdl\n\nPreserve schema descriptions through SDL",
+          "timestamp": "2026-12-22T12:59:20-05:00",
+          "tree_id": "6018dbdf89c0f31dde960feb6140593b24911a8c",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/0940bde6b9b4ac2271c1c342465ae337568ceeea"
+        },
+        "date": 1797962481678,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.89,
             "unit": "%"
           }
         ]
