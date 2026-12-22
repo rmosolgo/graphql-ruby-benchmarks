@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797971365414,
+  "lastUpdate": 1797971367830,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -54881,6 +54881,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.91,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6",
+          "message": "Merge pull request #5958 from 3johnmjimenez/fix/don-t-wrap-long-lines-in-graphql-language\n\nDon't wrap long lines in GraphQL::Language::BlockString.print",
+          "timestamp": "2026-12-22T15:27:08-05:00",
+          "tree_id": "9e30eb96f547ca6f041b86f4345b046b20fe2b97",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/2e15c62ef74700909aed4cf69ccb3ae6b3b6baa6"
+        },
+        "date": 1797971367283,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.92,
             "unit": "%"
           }
         ]
