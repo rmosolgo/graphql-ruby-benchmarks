@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962577021,
+  "lastUpdate": 1797962579376,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -48693,6 +48693,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.89,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "fe2c428f2b24db54a8682a26d9c484f83b4f03c4",
+          "message": "Merge pull request #5976 from ydah/print-out-of-range-float-literals-as-floats\n\nPrint out-of-range float literals as floats",
+          "timestamp": "2026-12-22T13:01:20-05:00",
+          "tree_id": "b62b18e0e78b3d844d6be30c69e51d4a25dcc40e",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/fe2c428f2b24db54a8682a26d9c484f83b4f03c4"
+        },
+        "date": 1797962578956,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.9,
             "unit": "%"
           }
         ]
