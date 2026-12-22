@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966756099,
+  "lastUpdate": 1797966758187,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -53535,6 +53535,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/4087c3fb26253a73ad76dd323a3447c388ed736f"
         },
         "date": 1797966617148,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.89,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4e8410b63e7fc9ae361d8507af6bd37d2a8ab4b2",
+          "message": "Merge pull request #5962 from 3johnmjimenez/fix/fix-language-printer-when-object-interface\n\nFix Language::Printer when object interfaces or union types are nil",
+          "timestamp": "2026-12-22T14:10:59-05:00",
+          "tree_id": "30eaf6fee3b21350eb2f3aeb21c5439c4d43f4f5",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/4e8410b63e7fc9ae361d8507af6bd37d2a8ab4b2"
+        },
+        "date": 1797966757772,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
