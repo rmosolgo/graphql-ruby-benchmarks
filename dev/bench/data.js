@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797967159153,
+  "lastUpdate": 1797968087258,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10640,6 +10640,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.4%",
             "unit": "i/s",
             "extra": "148.000 iterations in 5.063463s (34.21 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dfcc85fa6bd1c4506ffc498d9949810ebba25add",
+          "message": "Merge pull request #5956 from 3johnmjimenez/fix/apply-root-operation-types-from-extend-sch\n\nApply root operation types from `extend schema` in `Schema.from_definition`",
+          "timestamp": "2026-12-22T14:33:21-05:00",
+          "tree_id": "29ed7957f03e506109d74a78af82dfc301089c47",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/dfcc85fa6bd1c4506ffc498d9949810ebba25add"
+        },
+        "date": 1797968086998,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6596,
+            "range": "±5.0%",
+            "unit": "i/s",
+            "extra": "33.320k iterations in 5.051442s (151.60 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1094,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "5.504k iterations in 5.032604s (914.35 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2717,
+            "range": "±4.2%",
+            "unit": "i/s",
+            "extra": "13.700k iterations in 5.042568s (368.07 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 200.573,
+            "range": "±5.5%",
+            "unit": "i/s",
+            "extra": "1.008k iterations in 5.025602s (4.99 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 46.484,
+            "range": "±4.3%",
+            "unit": "i/s",
+            "extra": "236.000 iterations in 5.077058s (21.51 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 132.434,
+            "range": "±3.8%",
+            "unit": "i/s",
+            "extra": "672.000 iterations in 5.074208s (7.55 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6326,
+            "range": "±4.8%",
+            "unit": "i/s",
+            "extra": "31.980k iterations in 5.054965s (158.07 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 45.227,
+            "range": "±4.4%",
+            "unit": "i/s",
+            "extra": "228.000 iterations in 5.041204s (22.11 ms/i)"
           }
         ]
       }
