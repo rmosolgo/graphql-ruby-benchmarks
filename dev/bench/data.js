@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797964966421,
+  "lastUpdate": 1797965231106,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10080,6 +10080,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.3%",
             "unit": "i/s",
             "extra": "220.000 iterations in 5.058995s (23.00 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "556082dab897732246572b339f087b8a66662b75",
+          "message": "Merge pull request #5968 from jinwovo/fix/5967-built-in-scalar-extension\n\nDon't let from_definition extend built-in scalars",
+          "timestamp": "2026-12-22T13:45:44-05:00",
+          "tree_id": "37acbbec1c824a7e40cc5d623145bb785f72edbb",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/556082dab897732246572b339f087b8a66662b75"
+        },
+        "date": 1797965230866,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4455,
+            "range": "±1.3%",
+            "unit": "i/s",
+            "extra": "22.308k iterations in 5.007915s (224.49 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 734.898,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "3.710k iterations in 5.048318s (1.36 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2066,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "10.431k iterations in 5.049643s (484.10 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 154.33,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "780.000 iterations in 5.054092s (6.48 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 36.052,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "183.000 iterations in 5.076059s (27.74 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 105.038,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "530.000 iterations in 5.045814s (9.52 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4848,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "24.450k iterations in 5.043200s (206.27 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 30.259,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "153.000 iterations in 5.056351s (33.05 ms/i)"
           }
         ]
       }
