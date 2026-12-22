@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797968091408,
+  "lastUpdate": 1797968093399,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -54439,6 +54439,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.87,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dfcc85fa6bd1c4506ffc498d9949810ebba25add",
+          "message": "Merge pull request #5956 from 3johnmjimenez/fix/apply-root-operation-types-from-extend-sch\n\nApply root operation types from `extend schema` in `Schema.from_definition`",
+          "timestamp": "2026-12-22T14:33:21-05:00",
+          "tree_id": "29ed7957f03e506109d74a78af82dfc301089c47",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/dfcc85fa6bd1c4506ffc498d9949810ebba25add"
+        },
+        "date": 1797968093120,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
             "unit": "%"
           }
         ]
