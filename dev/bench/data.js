@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966527339,
+  "lastUpdate": 1797966611548,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10400,6 +10400,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.8%",
             "unit": "i/s",
             "extra": "180.000 iterations in 5.049591s (28.05 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4087c3fb26253a73ad76dd323a3447c388ed736f",
+          "message": "Merge pull request #5964 from 3johnmjimenez/fix/validate-callable-entries-in-buildfromdefi\n\nValidate callable entries in BuildFromDefinition::ResolveMap",
+          "timestamp": "2026-12-22T14:08:03-05:00",
+          "tree_id": "30d55331bf8b25bd97bc4703b8de698af7c872f4",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/4087c3fb26253a73ad76dd323a3447c388ed736f"
+        },
+        "date": 1797966611290,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5187,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "26.130k iterations in 5.037437s (192.78 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 844.603,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "4.275k iterations in 5.061550s (1.18 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2624,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "13.209k iterations in 5.033978s (381.10 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 194.803,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "988.000 iterations in 5.071801s (5.13 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 39.342,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "200.000 iterations in 5.083670s (25.42 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 127.295,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "648.000 iterations in 5.090547s (7.86 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6303,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "31.556k iterations in 5.006740s (158.66 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 34.397,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "174.000 iterations in 5.058522s (29.07 ms/i)"
           }
         ]
       }
