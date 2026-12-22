@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962579376,
+  "lastUpdate": 1797962669851,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9680,6 +9680,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.4%",
             "unit": "i/s",
             "extra": "208.000 iterations in 5.025095s (24.16 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "95aca9adc5e6473a673e28a9e2a49f6c4bf1b7c9",
+          "message": "Merge pull request #5972 from ydah/ignore-input-object-field-order-in-field-merge\n\nIgnore the order of input object fields when comparing field arguments",
+          "timestamp": "2026-12-22T13:02:28-05:00",
+          "tree_id": "f467c12c0a4fd7c7308e45a6fef7d8289427e44a",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/95aca9adc5e6473a673e28a9e2a49f6c4bf1b7c9"
+        },
+        "date": 1797962669273,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4440,
+            "range": "±1.2%",
+            "unit": "i/s",
+            "extra": "22.304k iterations in 5.023987s (225.25 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 728.751,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "3.692k iterations in 5.066199s (1.37 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2051,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "10.317k iterations in 5.031260s (487.67 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 140.81,
+            "range": "±3.6%",
+            "unit": "i/s",
+            "extra": "714.000 iterations in 5.070650s (7.10 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 34.023,
+            "range": "±2.9%",
+            "unit": "i/s",
+            "extra": "171.000 iterations in 5.026083s (29.39 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 97.815,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "495.000 iterations in 5.060568s (10.22 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4700,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "23.970k iterations in 5.099860s (212.76 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 28.964,
+            "range": "±3.5%",
+            "unit": "i/s",
+            "extra": "146.000 iterations in 5.040706s (34.53 ms/i)"
           }
         ]
       }
