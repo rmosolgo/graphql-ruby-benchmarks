@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797963518830,
+  "lastUpdate": 1797963626148,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9920,6 +9920,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.8%",
             "unit": "i/s",
             "extra": "270.000 iterations in 5.064277s (18.76 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ecb4be4a386ac90df0bef563a144bc6acff8da67",
+          "message": "Merge pull request #5969 from ydah/fix-missing-variable-in-list-argument\n\nUse null for missing variables in list arguments",
+          "timestamp": "2026-12-22T13:18:20-05:00",
+          "tree_id": "687642cdcef41cc18a24f1f71f41f17e601e4103",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/ecb4be4a386ac90df0bef563a144bc6acff8da67"
+        },
+        "date": 1797963625929,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4474,
+            "range": "±0.9%",
+            "unit": "i/s",
+            "extra": "22.638k iterations in 5.060169s (223.53 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 733.106,
+            "range": "±1.1%",
+            "unit": "i/s",
+            "extra": "3.685k iterations in 5.026557s (1.36 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2083,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "10.545k iterations in 5.062875s (480.12 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 155.118,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "784.000 iterations in 5.054220s (6.45 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 35.588,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "180.000 iterations in 5.057903s (28.10 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 105.283,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "530.000 iterations in 5.034071s (9.50 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 4828,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "24.450k iterations in 5.064100s (207.12 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 30.112,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "152.000 iterations in 5.047877s (33.21 ms/i)"
           }
         ]
       }
