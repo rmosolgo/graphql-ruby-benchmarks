@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797965435059,
+  "lastUpdate": 1797966522047,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10320,6 +10320,86 @@ window.BENCHMARK_DATA = {
             "range": "±3.5%",
             "unit": "i/s",
             "extra": "146.000 iterations in 5.055857s (34.63 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "879ef64cff4e697e7cdf9213c1a26d61ecbf1c6a",
+          "message": "Merge pull request #5966 from 3johnmjimenez/fix/reject-duplicate-non-repeatable-directives\n\nReject duplicate non-repeatable directives in Schema.from_definition",
+          "timestamp": "2026-12-22T14:06:43-05:00",
+          "tree_id": "3e775311fc450bf77aadcefe02b0e84bf268afd1",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/879ef64cff4e697e7cdf9213c1a26d61ecbf1c6a"
+        },
+        "date": 1797966521827,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5269,
+            "range": "±1.2%",
+            "unit": "i/s",
+            "extra": "26.656k iterations in 5.058763s (189.78 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 861.827,
+            "range": "±1.3%",
+            "unit": "i/s",
+            "extra": "4.340k iterations in 5.035814s (1.16 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2642,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "13.300k iterations in 5.033282s (378.44 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 197.587,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "988.000 iterations in 5.000325s (5.06 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 40.076,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "201.000 iterations in 5.015502s (24.95 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 128.055,
+            "range": "±1.6%",
+            "unit": "i/s",
+            "extra": "648.000 iterations in 5.060308s (7.81 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6515,
+            "range": "±1.5%",
+            "unit": "i/s",
+            "extra": "32.700k iterations in 5.018941s (153.48 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 35.646,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "180.000 iterations in 5.049591s (28.05 ms/i)"
           }
         ]
       }
