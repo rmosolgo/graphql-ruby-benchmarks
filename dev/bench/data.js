@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797963629788,
+  "lastUpdate": 1797963631471,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -50441,6 +50441,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/a8bb00ce431b254520ee83d1ccbea01370ab09ce"
         },
         "date": 1797963518642,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.9,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ecb4be4a386ac90df0bef563a144bc6acff8da67",
+          "message": "Merge pull request #5969 from ydah/fix-missing-variable-in-list-argument\n\nUse null for missing variables in list arguments",
+          "timestamp": "2026-12-22T13:18:20-05:00",
+          "tree_id": "687642cdcef41cc18a24f1f71f41f17e601e4103",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/ecb4be4a386ac90df0bef563a144bc6acff8da67"
+        },
+        "date": 1797963631286,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
