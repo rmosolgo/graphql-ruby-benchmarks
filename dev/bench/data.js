@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797965234790,
+  "lastUpdate": 1797965236763,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -51325,6 +51325,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/82bde563f83781f149f072cff56be3aaa155efaa"
         },
         "date": 1797964966016,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.9,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "556082dab897732246572b339f087b8a66662b75",
+          "message": "Merge pull request #5968 from jinwovo/fix/5967-built-in-scalar-extension\n\nDon't let from_definition extend built-in scalars",
+          "timestamp": "2026-12-22T13:45:44-05:00",
+          "tree_id": "37acbbec1c824a7e40cc5d623145bb785f72edbb",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/556082dab897732246572b339f087b8a66662b75"
+        },
+        "date": 1797965236554,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
