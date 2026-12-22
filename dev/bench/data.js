@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797965334043,
+  "lastUpdate": 1797965336294,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -51787,6 +51787,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.9,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6eca8d6bab30731e21343eae581a18235cb9b669",
+          "message": "Merge pull request #5970 from ydah/validate-one-of-in-variable-defaults\n\nReject null OneOf fields in variable default values",
+          "timestamp": "2026-12-22T13:46:08-05:00",
+          "tree_id": "162c99edada75cb60bf6710e21adc6977e5b1a46",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/6eca8d6bab30731e21343eae581a18235cb9b669"
+        },
+        "date": 1797965335965,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
             "unit": "%"
           }
         ]
