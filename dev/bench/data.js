@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962482493,
+  "lastUpdate": 1797962572011,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -9600,6 +9600,86 @@ window.BENCHMARK_DATA = {
             "range": "±6.2%",
             "unit": "i/s",
             "extra": "245.000 iterations in 5.037440s (20.56 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "fe2c428f2b24db54a8682a26d9c484f83b4f03c4",
+          "message": "Merge pull request #5976 from ydah/print-out-of-range-float-literals-as-floats\n\nPrint out-of-range float literals as floats",
+          "timestamp": "2026-12-22T13:01:20-05:00",
+          "tree_id": "b62b18e0e78b3d844d6be30c69e51d4a25dcc40e",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/fe2c428f2b24db54a8682a26d9c484f83b4f03c4"
+        },
+        "date": 1797962571254,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6563,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "33.128k iterations in 5.047509s (152.36 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1057,
+            "range": "±5.9%",
+            "unit": "i/s",
+            "extra": "5.292k iterations in 5.007901s (946.32 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2669,
+            "range": "±4.6%",
+            "unit": "i/s",
+            "extra": "13.600k iterations in 5.095326s (374.66 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 189.939,
+            "range": "±3.2%",
+            "unit": "i/s",
+            "extra": "960.000 iterations in 5.054245s (5.26 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 44.946,
+            "range": "±2.2%",
+            "unit": "i/s",
+            "extra": "228.000 iterations in 5.072803s (22.25 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 129.469,
+            "range": "±3.1%",
+            "unit": "i/s",
+            "extra": "648.000 iterations in 5.005064s (7.72 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6163,
+            "range": "±4.8%",
+            "unit": "i/s",
+            "extra": "31.250k iterations in 5.070468s (162.25 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 41.392,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "208.000 iterations in 5.025095s (24.16 ms/i)"
           }
         ]
       }
