@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031480402,
+  "lastUpdate": 1798031482170,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -52696,6 +52696,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - allocated memsize",
             "value": 8774000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4a1c7fd0a6f769aa8eba6202791e44c071fa7303",
+          "message": "Merge pull request #5983 from ydah/require-compatible-graphql-in-c-parser\n\nRequire graphql 2.6.17+ in graphql-c_parser",
+          "timestamp": "2026-12-23T08:08:34-05:00",
+          "tree_id": "fd4c5d0e4291357f4497a84a656525c4df0bcbe3",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/4a1c7fd0a6f769aa8eba6202791e44c071fa7303"
+        },
+        "date": 1798031481876,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8773000,
             "unit": "bytes"
           },
           {
