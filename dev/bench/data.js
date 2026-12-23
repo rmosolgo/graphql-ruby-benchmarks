@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798037768717,
+  "lastUpdate": 1798037771437,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -58397,6 +58397,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/0fd1a9359b4ce47654f76ee753d455c362a7891c"
         },
         "date": 1798031830930,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9cd4cac8fbd5d6aa62e5f1e258c36063bc7a1709",
+          "message": "Merge pull request #5985 from ydah/allow-list-variables-inside-nested-list-literals\n\nAccept list variables in mixed list literals when legacy usages are allowed",
+          "timestamp": "2026-12-23T09:54:31-05:00",
+          "tree_id": "2f74f91c4f253f9b02451bffaa2ecdb75b8419d8",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/9cd4cac8fbd5d6aa62e5f1e258c36063bc7a1709"
+        },
+        "date": 1798037770675,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
