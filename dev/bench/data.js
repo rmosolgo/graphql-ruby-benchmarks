@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031635210,
+  "lastUpdate": 1798031637203,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -53094,6 +53094,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - allocated memsize",
             "value": 8773000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 4673000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13841,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "137f503ba6f93ab22731ff9ff84e71565c68230b",
+          "message": "Merge pull request #5986 from ydah/avoid-quadratic-validation-of-nested-input-objects\n\nValidate each nested input object literal once",
+          "timestamp": "2026-12-23T08:12:29-05:00",
+          "tree_id": "477ce515b6f9b7b0327fd561c440db47034a40e8",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/137f503ba6f93ab22731ff9ff84e71565c68230b"
+        },
+        "date": 1798031637003,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 8774000,
             "unit": "bytes"
           },
           {
