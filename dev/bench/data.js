@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797973109801,
+  "lastUpdate": 1798031386566,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -10960,6 +10960,86 @@ window.BENCHMARK_DATA = {
             "range": "±5.8%",
             "unit": "i/s",
             "extra": "265.000 iterations in 5.082582s (19.18 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e5f9fa855af58f7809e8dd2d8e078f25ec78a79f",
+          "message": "Merge pull request #5987 from ydah/fix-null-and-keyword-enum-value-positions\n\nFix positions of null, keyword enum values, and non-null types in the Ruby parser",
+          "timestamp": "2026-12-23T08:07:41-05:00",
+          "tree_id": "7603668d227ff6d85dbcdd9362f3c12dd3516791",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e5f9fa855af58f7809e8dd2d8e078f25ec78a79f"
+        },
+        "date": 1798031386323,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 4710,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "23.628k iterations in 5.016316s (212.30 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 787.97,
+            "range": "±1.9%",
+            "unit": "i/s",
+            "extra": "3.953k iterations in 5.016689s (1.27 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2263,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "11.426k iterations in 5.049174s (441.90 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 169.326,
+            "range": "±1.8%",
+            "unit": "i/s",
+            "extra": "848.000 iterations in 5.008093s (5.91 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 39.161,
+            "range": "±0.0%",
+            "unit": "i/s",
+            "extra": "196.000 iterations in 5.005016s (25.54 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 114.397,
+            "range": "±1.7%",
+            "unit": "i/s",
+            "extra": "580.000 iterations in 5.070042s (8.74 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 5251,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "26.447k iterations in 5.036426s (190.43 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 33.449,
+            "range": "±3.0%",
+            "unit": "i/s",
+            "extra": "168.000 iterations in 5.022627s (29.90 ms/i)"
           }
         ]
       }
