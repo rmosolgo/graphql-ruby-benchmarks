@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031730474,
+  "lastUpdate": 1798031825661,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -11280,6 +11280,86 @@ window.BENCHMARK_DATA = {
             "range": "±4.4%",
             "unit": "i/s",
             "extra": "232.000 iterations in 5.083474s (21.91 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0fd1a9359b4ce47654f76ee753d455c362a7891c",
+          "message": "Merge pull request #5981 from fuzzyrichie/slimmer-schema-members\n\nReduce the memory retained by fields and other schema members",
+          "timestamp": "2026-12-23T08:15:40-05:00",
+          "tree_id": "abe57b753df696731fc95118bba29d56e2a603f9",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/0fd1a9359b4ce47654f76ee753d455c362a7891c"
+        },
+        "date": 1798031825377,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 5391,
+            "range": "±0.8%",
+            "unit": "i/s",
+            "extra": "27.438k iterations in 5.089408s (185.49 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 870.551,
+            "range": "±2.0%",
+            "unit": "i/s",
+            "extra": "4.420k iterations in 5.077245s (1.15 ms/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2663,
+            "range": "±2.1%",
+            "unit": "i/s",
+            "extra": "13.566k iterations in 5.093337s (375.45 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 195.564,
+            "range": "±4.1%",
+            "unit": "i/s",
+            "extra": "988.000 iterations in 5.052058s (5.11 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 36.97,
+            "range": "±2.7%",
+            "unit": "i/s",
+            "extra": "186.000 iterations in 5.031050s (27.05 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 124.735,
+            "range": "±2.4%",
+            "unit": "i/s",
+            "extra": "636.000 iterations in 5.098796s (8.02 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6205,
+            "range": "±2.5%",
+            "unit": "i/s",
+            "extra": "31.458k iterations in 5.069407s (161.15 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 35.673,
+            "range": "±2.8%",
+            "unit": "i/s",
+            "extra": "180.000 iterations in 5.045793s (28.03 ms/i)"
           }
         ]
       }
