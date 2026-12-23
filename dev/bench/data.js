@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031829349,
+  "lastUpdate": 1798031831186,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -57975,6 +57975,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "sorbet - typed calls",
             "value": 32.92,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0fd1a9359b4ce47654f76ee753d455c362a7891c",
+          "message": "Merge pull request #5981 from fuzzyrichie/slimmer-schema-members\n\nReduce the memory retained by fields and other schema members",
+          "timestamp": "2026-12-23T08:15:40-05:00",
+          "tree_id": "abe57b753df696731fc95118bba29d56e2a603f9",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/0fd1a9359b4ce47654f76ee753d455c362a7891c"
+        },
+        "date": 1798031830930,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.91,
             "unit": "%"
           }
         ]
