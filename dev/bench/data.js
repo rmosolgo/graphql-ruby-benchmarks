@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031390556,
+  "lastUpdate": 1798031392265,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -56187,6 +56187,50 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/rmosolgo/graphql-ruby/commit/731b9c18bb9ec77f2ba7c6d3c2221528cc36e81f"
         },
         "date": 1797973109393,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "sorbet - files at typed: true or stricter",
+            "value": 93.79,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - files at typed: strict or stricter",
+            "value": 45.76,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - methods with signatures",
+            "value": 1.52,
+            "unit": "%"
+          },
+          {
+            "name": "sorbet - typed calls",
+            "value": 32.92,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e5f9fa855af58f7809e8dd2d8e078f25ec78a79f",
+          "message": "Merge pull request #5987 from ydah/fix-null-and-keyword-enum-value-positions\n\nFix positions of null, keyword enum values, and non-null types in the Ruby parser",
+          "timestamp": "2026-12-23T08:07:41-05:00",
+          "tree_id": "7603668d227ff6d85dbcdd9362f3c12dd3516791",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/e5f9fa855af58f7809e8dd2d8e078f25ec78a79f"
+        },
+        "date": 1798031392045,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
