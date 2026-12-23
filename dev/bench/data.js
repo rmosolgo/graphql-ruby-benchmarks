@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798037766011,
+  "lastUpdate": 1798037768717,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -54288,6 +54288,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "build large schema - allocated memsize",
             "value": 7928000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - retained memsize",
+            "value": 3715000,
+            "unit": "bytes"
+          },
+          {
+            "name": "build large schema - allocated objects",
+            "value": 51054,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - retained objects",
+            "value": 13141,
+            "unit": "objects"
+          },
+          {
+            "name": "build large schema - allocated strings",
+            "value": 50,
+            "unit": "strings"
+          },
+          {
+            "name": "build large schema - retained strings",
+            "value": 50,
+            "unit": "strings"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9cd4cac8fbd5d6aa62e5f1e258c36063bc7a1709",
+          "message": "Merge pull request #5985 from ydah/allow-list-variables-inside-nested-list-literals\n\nAccept list variables in mixed list literals when legacy usages are allowed",
+          "timestamp": "2026-12-23T09:54:31-05:00",
+          "tree_id": "2f74f91c4f253f9b02451bffaa2ecdb75b8419d8",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/9cd4cac8fbd5d6aa62e5f1e258c36063bc7a1709"
+        },
+        "date": 1798037767911,
+        "tool": "rubymemory",
+        "benches": [
+          {
+            "name": "build large schema - allocated memsize",
+            "value": 7927000,
             "unit": "bytes"
           },
           {
