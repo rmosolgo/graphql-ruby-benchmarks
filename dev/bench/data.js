@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798031638906,
+  "lastUpdate": 1798031724073,
   "repoUrl": "https://github.com/rmosolgo/graphql-ruby",
   "entries": {
     "Runtime": [
@@ -11200,6 +11200,86 @@ window.BENCHMARK_DATA = {
             "range": "±2.3%",
             "unit": "i/s",
             "extra": "216.000 iterations in 5.050477s (23.38 ms/i)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rdmosolgo@gmail.com",
+            "name": "Robert Mosolgo",
+            "username": "rmosolgo"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "635584ad2d7dd86f61a34b1df9366806f42a307c",
+          "message": "Merge pull request #5982 from ydah/make-is-one-of-introspection-field-nullable\n\nMake `__Type.isOneOf` nullable and null for non-input-object types",
+          "timestamp": "2026-12-23T08:13:12-05:00",
+          "tree_id": "e6b39d1f3579b23560063f4d861636095719f3b6",
+          "url": "https://github.com/rmosolgo/graphql-ruby/commit/635584ad2d7dd86f61a34b1df9366806f42a307c"
+        },
+        "date": 1798031723694,
+        "tool": "rubyruntime",
+        "benches": [
+          {
+            "name": "parse - introspection",
+            "value": 6761,
+            "range": "±4.9%",
+            "unit": "i/s",
+            "extra": "33.947k iterations in 5.021221s (147.91 μs/i)"
+          },
+          {
+            "name": "parse - big query",
+            "value": 1142,
+            "range": "±2.6%",
+            "unit": "i/s",
+            "extra": "5.712k iterations in 5.001328s (875.58 μs/i)"
+          },
+          {
+            "name": "validate - abstract fragments",
+            "value": 2839,
+            "range": "±3.3%",
+            "unit": "i/s",
+            "extra": "14.202k iterations in 5.001794s (352.19 μs/i)"
+          },
+          {
+            "name": "validate - big query",
+            "value": 213.532,
+            "range": "±8.0%",
+            "unit": "i/s",
+            "extra": "1.081k iterations in 5.062463s (4.68 ms/i)"
+          },
+          {
+            "name": "validate - fields will merge",
+            "value": 47.36,
+            "range": "±6.3%",
+            "unit": "i/s",
+            "extra": "240.000 iterations in 5.067538s (21.11 ms/i)"
+          },
+          {
+            "name": "execute - introspection",
+            "value": 149.621,
+            "range": "±4.7%",
+            "unit": "i/s",
+            "extra": "754.000 iterations in 5.039406s (6.68 ms/i)"
+          },
+          {
+            "name": "execute - small query on large schema",
+            "value": 6566,
+            "range": "±4.5%",
+            "unit": "i/s",
+            "extra": "33.276k iterations in 5.068052s (152.30 μs/i)"
+          },
+          {
+            "name": "execute - large result",
+            "value": 45.638,
+            "range": "±4.4%",
+            "unit": "i/s",
+            "extra": "232.000 iterations in 5.083474s (21.91 ms/i)"
           }
         ]
       }
